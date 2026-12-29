@@ -1,0 +1,6 @@
+{
+  "name": "空域雷达",
+  "description": "实时民航 ADS-B 雷达扫描应用，展示航班相对位置、航班号、速度与高度等遥测信息。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

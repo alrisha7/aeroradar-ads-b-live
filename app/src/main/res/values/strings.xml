@@ -1,0 +1,87 @@
+<resources>
+    <string name="app_name">空域雷达</string>
+
+    <!-- Navigation -->
+    <string name="nav_radar">雷达</string>
+    <string name="nav_flights">航班</string>
+    <string name="nav_settings">设置</string>
+
+    <!-- HUD & Radar -->
+    <string name="radar_live_status">实时扫描</string>
+    <string name="radar_paused_status">已暂停</string>
+    <string name="radar_scanning_status">连接中…</string>
+    <string name="radar_error_status">连接异常</string>
+    <string name="radar_targets_count">%1$d 架</string>
+    <string name="radar_range_label">扫描半径</string>
+    <string name="radar_refresh_cd">立即刷新雷达数据</string>
+    <string name="radar_pause_cd">暂停或恢复雷达扫描</string>
+    <string name="radar_station_cd">切换雷达中心位置</string>
+    <string name="radar_locate_cd">定位到当前位置</string>
+    <string name="radar_empty_title">当前空域暂无航班信号</string>
+    <string name="radar_empty_hint">可扩大扫描半径或切换至繁忙枢纽机场</string>
+    <string name="radar_retry">重试连接</string>
+
+    <!-- Labels & Legends -->
+    <string name="legend_high">高空巡航</string>
+    <string name="legend_mid">中空飞行</string>
+    <string name="legend_low">低空进近</string>
+    <string name="legend_ground">地面滑行</string>
+
+    <!-- Aircraft Detail -->
+    <string name="detail_altitude">飞行高度</string>
+    <string name="detail_speed">地面速度</string>
+    <string name="detail_track">航向角</string>
+    <string name="detail_relative">相对位置</string>
+    <string name="detail_vrate">垂直速率</string>
+    <string name="detail_squawk">应答机</string>
+    <string name="detail_aircraft_type">机型</string>
+    <string name="detail_registration">注册号</string>
+    <string name="detail_icao">ICAO 码</string>
+    <string name="detail_ground">地面</string>
+    <string name="detail_unknown">--</string>
+    <string name="detail_close_cd">关闭航班详情</string>
+    <string name="detail_center_here">以此航班为中心</string>
+    <string name="detail_emergency_badge">紧急应答</string>
+
+    <!-- Station Picker -->
+    <string name="station_picker_title">选择雷达中心站</string>
+    <string name="station_my_location">使用我的当前位置</string>
+    <string name="station_my_location_sub">请求粗略定位，扫描您头顶的实时民航航班</string>
+    <string name="station_presets_header">热门民航枢纽</string>
+    <string name="station_custom_header">自定义经纬度坐标</string>
+    <string name="station_lat_label">纬度 (-90 ~ 90)</string>
+    <string name="station_lon_label">经度 (-180 ~ 180)</string>
+    <string name="station_apply_custom">应用坐标</string>
+    <string name="station_invalid_coords">请输入有效的经纬度数值</string>
+    <string name="station_location_denied">未授予位置权限，可手动选择枢纽或输入坐标</string>
+    <string name="station_location_unavailable">无法获取设备位置，请稍后重试或选择枢纽</string>
+
+    <!-- Flight List -->
+    <string name="flights_search_hint">搜索航班号、航空公司、机型或应答机…</string>
+    <string name="flights_sort_distance">距离最近</string>
+    <string name="flights_sort_altitude">高度最高</string>
+    <string name="flights_sort_speed">速度最快</string>
+    <string name="flights_sort_callsign">航班号</string>
+    <string name="flights_airborne_only">仅空中航班</string>
+    <string name="flights_no_matches">没有找到匹配的航班</string>
+
+    <!-- Settings -->
+    <string name="settings_title">雷达与遥测设置</string>
+    <string name="settings_units_section">计量单位</string>
+    <string name="settings_units_aviation">航空标准 (海里 / 英尺 / 节)</string>
+    <string name="settings_units_metric">公制单位 (公里 / 米 / 公里每小时)</string>
+    <string name="settings_provider_section">公开 ADS-B 数据源</string>
+    <string name="settings_provider_auto">自动容灾 (ADSB.fi → ADSB.lol → OpenSky)</string>
+    <string name="settings_provider_adsbfi">ADSB.fi 开放数据</string>
+    <string name="settings_provider_adsblol">ADSB.lol 开放数据</string>
+    <string name="settings_provider_opensky">OpenSky Network</string>
+    <string name="settings_display_section">雷达画面显示</string>
+    <string name="settings_tag_mode">标牌显示策略</string>
+    <string name="settings_tag_smart">智能防重叠</string>
+    <string name="settings_tag_all">全部标牌</string>
+    <string name="settings_tag_selected">仅选中航班</string>
+    <string name="settings_show_vectors">显示航向速度预测线</string>
+    <string name="settings_refresh_interval">自动扫描刷新频率</string>
+    <string name="settings_about_section">数据说明</string>
+    <string name="settings_about_body">本应用实时拉取公开社区 ADS-B 地面接收站广播数据（ADSB.fi、ADSB.lol、OpenSky Network），按大圆航线公式实时计算各民航客机相对雷达中心的方位角与距离。数据仅供参考与航空爱好展示，不可用于实际航空导航。</string>
+</resources>
